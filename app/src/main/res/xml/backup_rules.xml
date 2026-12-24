@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Pertahankan preferensi & koleksi pengguna, kecualikan cache/cookie/state notifikasi sementara -->
+    <include domain="sharedpref" path="animestream_prefs.xml" />
+    <include domain="database" path="anime_database" />
+    <exclude domain="database" path="anime_database-wal" />
+    <exclude domain="database" path="anime_database-shm" />
+</full-backup-content>
